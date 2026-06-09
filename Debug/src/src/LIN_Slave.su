@@ -1,0 +1,10 @@
+LIN_Slave.c:188:13:DMAReceive	16	static
+LIN_Slave.c:242:6:LIN_Slave_GPIO_Init	4	static
+LIN_Slave.c:278:6:LIN_Slave_UART5_Init	4	static
+LIN_Slave.c:321:6:LIN_Slave_TX_DMA_Init	4	static
+LIN_Slave.c:380:6:LIN_Slave_RX_DMA_Init	4	static
+LIN_Slave.c:438:6:LIN_Slave_Enable	4	static
+LIN_Slave.c:456:6:LIN_Slave_RX_DMA_IRQ_Callback	4	static
+LIN_Slave.c:480:6:LIN_Slave_TX_DMA_IRQ_Callback	4	static
+LIN_Slave.c:501:6:LIN_Slave_UART5_IRQ_Callback	4	static
+LIN_Slave.c:527:6:LIN_Slave_Process	8	static

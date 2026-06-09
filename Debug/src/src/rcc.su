@@ -1,0 +1,5 @@
+core_cm4.h:1638:22:NVIC_SystemReset	4	static
+rcc.c:137:6:RCC_SystemReset	8	static
+rcc.c:149:6:RCC_DetectResetSource	16	static
+rcc.c:192:6:RCC_ProcessReset	8	static
+rcc.c:235:6:RCC_ClockOut_Setup	4	static

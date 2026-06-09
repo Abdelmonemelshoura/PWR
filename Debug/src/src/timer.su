@@ -1,0 +1,11 @@
+timer.c:160:6:TIM6_UpCount_Config	4	static
+timer.c:185:6:TIM3_DownCount_Config	4	static
+timer.c:210:6:TIM4_UpDownCount_Config	4	static
+timer.c:238:6:TIM4_IRQ_Callback	8	static
+timer.c:254:6:TIM8_ETR_Config	4	static
+timer.c:322:6:TIM8_IRQ_Callback	8	static
+timer.c:353:6:TIM1_Measure_PWM_Config	4	static
+timer.c:483:6:TIM1_Measure_PWM_Main	4	static
+timer.c:509:6:TIM1_Generate_PWM_Config	4	static
+timer.c:588:6:TIM1_Update_PWM	16	static
+timer.c:628:6:TIM8_Generate_OnePulse_Config	4	static

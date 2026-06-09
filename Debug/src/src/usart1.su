@@ -1,0 +1,11 @@
+usart1.c:195:25:strCmp	32	static
+usart1.c:231:13:strTransmit	16	static
+usart1.c:282:6:USART1_GPIO_Config	4	static
+usart1.c:322:6:USART1_TX_DMA_Config	4	static
+usart1.c:381:6:USART1_RX_DMA_Config	4	static
+usart1.c:445:6:USART1_Init	4	static
+usart1.c:504:6:USART1_Enable	4	static
+usart1.c:539:6:USART1_IRQ_Callback	4	static
+usart1.c:585:6:USART1_TX_DMA_IRQ_Callback	4	static
+usart1.c:606:6:USART1_RX_DMA_IRQ_Callback	16	static
+usart1.c:650:6:USART1_Process	16	static

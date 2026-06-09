@@ -1,0 +1,2 @@
+lpwr.c:150:6:LPWR_Main	24	static
+lpwr.c:341:6:LPWR_PB_IRQ_Callback	4	static

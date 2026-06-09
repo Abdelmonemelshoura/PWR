@@ -1,0 +1,2 @@
+exti.c:117:6:EXTI_Init_PB	4	static
+exti.c:144:6:EXTI0_PB_IRQ_Callback	8	static
